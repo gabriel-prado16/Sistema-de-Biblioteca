@@ -106,9 +106,6 @@ def aplicativo_biblioteca():
         }
         logs.append(entrada)
 
-    # ------------------------------------------------------------------ #
-    #  FUNÇÃO DE CÁLCULO DE MULTA POR ATRASO                              #
-    # ------------------------------------------------------------------ #
     def calcular_multa_atraso(data_devolucao_prevista_str):
         """
         Recebe a data prevista de devolução (string 'YYYY-MM-DD').
@@ -124,7 +121,6 @@ def aplicativo_biblioteca():
             return 0, 0.0
         valor_multa = dias_atraso * MULTA_POR_DIA
         return dias_atraso, valor_multa
-    # ------------------------------------------------------------------ #
 
     def cadastrar_usuario():
         if len(usuarios) >= MAX_USUARIOS:
